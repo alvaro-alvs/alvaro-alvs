@@ -56,8 +56,7 @@
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=alvaro-alvs&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Álvaro GitHub Stats" height="150" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=alvaro-alvs&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150" />
+  <img src="./github-metrics.svg" alt="Álvaro GitHub Metrics" />
 </div>
 
 ---
