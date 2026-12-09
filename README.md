@@ -1,11 +1,11 @@
 <div align="center">
-  <h1 align="center">👋 Olá, eu sou o Álvaro Nascimento</h1>
-  <p align="center">
+  <h1>👋 Olá, eu sou o Álvaro Nascimento</h1>
+  <p>
     <b>Engenheiro de Software Fullstack & Arquiteto de Soluções</b> 🚀<br/>
     <i>Transformando regras de negócio complexas em produtos digitais escaláveis, resilientes e de alta performance.</i>
   </p>
 
-  <p align="center">
+  <p>
     <a href="https://alvaro-alvs.vercel.app" target="_blank">
       <img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
     </a>
@@ -30,13 +30,34 @@
 
 ---
 
+### 🛠️ Tech Stack
+
+<div align="center">
+  <p>
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+    <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+    <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+    <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
+    <img src="https://img.shields.io/badge/Mercado_Pago-00B1EA?style=for-the-badge&logo=mercadopago&logoColor=white" alt="Mercado Pago" />
+  </p>
+</div>
+
 ---
 
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alvaro-alvs&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Álvaro GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alvaro-alvs&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150" />
+  <img src="https://github-stats-extended.vercel.app/api?username=alvaro-alvs&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Álvaro GitHub Stats" height="150" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=alvaro-alvs&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150" />
 </div>
 
 ---
